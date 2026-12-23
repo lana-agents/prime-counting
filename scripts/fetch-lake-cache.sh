@@ -27,6 +27,7 @@ set -euo pipefail
 
 force=false
 check=default
+# shellcheck disable=SC2100
 for arg in "$@"; do
   case "$arg" in
     --force) force=true ;;
