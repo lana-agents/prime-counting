@@ -3,8 +3,8 @@
 #
 # The root file `PrimeCounting.lean` carries the standard copyright header,
 # which `mk_all --check` (a byte-for-byte comparison with the generated import list)
-# header followed directly by the imports, and then precisely what `mk_all` generates: strip the
-# run `mk_all --check` on the remainder, and restore the file in every case.
+# does not know about. So strip the header (it must be the standard one, directly followed by the
+# imports), run `mk_all --check` on the remainder, and restore the file in every case.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
